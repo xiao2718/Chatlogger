@@ -1,0 +1,10 @@
+{
+  "mod": {
+    "name": "Chat Log",
+    "description": "Logs every chat message to <game>/chatlogs/chat-YYYYMMDD-HHMMSS.log. New file per game start. Format: 'YYYY-MM-DD HH:MM:SS [type/mode] Speaker: message'. Includes user chat, NPC, system, and broadcasts. Flushed after every line.",
+    "author": "Alois",
+    "version": "1.0",
+    "type": "class",
+    "pxVersion": "20260403121506"
+  }
+}
